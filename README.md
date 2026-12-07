@@ -2,11 +2,11 @@
 
 ### Sales Intelligence MVP para venda consultiva no mercado gamer
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
-![Pytest](https://img.shields.io/badge/Tests-42%20Passing-2E8B57)
-![Sales Intelligence](https://img.shields.io/badge/Sales-Intelligence-7447DB)
-![Status](https://img.shields.io/badge/Status-MVP%20v0.3-315FE4)
+![Python](docs/badges/badge-c1bbe2690020c21e388b.svg)
+![Streamlit](docs/badges/badge-fb370fdb90ac9bb18a0e.svg)
+![Pytest](docs/badges/badge-6e16b57ec4a2e7872c0a.svg)
+![Sales Intelligence](docs/badges/badge-f264b1d2b3311fa63880.svg)
+![Status](docs/badges/badge-4222b221ea3f9062a4fd.svg)
 
 O **AI Gamer Sales Assistant** é um MVP de **Sales Intelligence** desenvolvido para apoiar vendedores na condução de vendas consultivas no segmento gamer e de tecnologia.
 
